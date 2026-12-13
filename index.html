@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#faf6f0">
+    <meta name="description" content="Un pequeño rincón creado con cariño para Ale. ¡Feliz cumpleaños!">
+
+    <title>Un día especial para Ale ♡</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Librería de confeti -->
+    <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="page-decoration decoration-one">✦</div>
+    <div class="page-decoration decoration-two">♡</div>
+
+    <!-- PORTADA -->
+    <header class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                UN PEQUEÑO DETALLE PARA ALGUIEN ESPECIAL
+            </span>
+
+            <div class="hero-flower">✿</div>
+
+            <h1>
+                Hoy el mundo<br>
+                es un poquito más<br>
+                <span>bonito, Ale.</span>
+            </h1>
+
+            <p class="hero-description">
+                Porque hay personas que hacen que cualquier partida
+                sea más divertida, cualquier momento más especial
+                y cualquier día un poquito mejor.
+            </p>
+
+            <button class="primary-button" id="startButton">
+                Hemos preparado algo para ti
+                <span>↓</span>
+            </button>
+
+            <div class="hero-footer">
+                <span>Con cariño, de parte de tus amigos</span>
+                <span>♡</span>
+            </div>
+
+        </div>
+
+        <div class="hero-side-note">
+            <span>made with love</span>
+            <span>✧</span>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- INTRODUCCIÓN -->
+        <section class="intro section reveal" id="recuerdos">
+
+            <span class="section-label">01 — UN LUGAR PARA RECORDAR</span>
+
+            <h2>Los momentos pequeños<br>
+                también son <em>gigantes.</em>
+            </h2>
+
+            <p>
+                Entre aventuras, conversaciones, risas y momentos
+                inesperados, hemos ido creando recuerdos que merecen
+                quedarse un ratito más.
+            </p>
+
+            <div class="intro-decoration">♡</div>
+
+        </section>
+
+
+        <!-- GALERÍA -->
+        <section class="gallery-section section reveal">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">02 — NUESTRO ÁLBUM</span>
+                    <h2>Un poquito de <em>nosotros.</em></h2>
+                </div>
+
+                <span class="heading-decoration">✿</span>
+            </div>
+
+            <p class="section-description">
+                Algunas capturas, algunos momentos y muchas historias
+                detrás de cada imagen.
+            </p>
+
+            <div class="photo-grid" id="photoGrid">
+                <!-- Las fotografías se generan desde JavaScript -->
+            </div>
+
+            <p class="gallery-hint">
+                Toca cualquier fotografía para verla más de cerca ♡
+            </p>
+
+        </section>
+
+
+        <!-- LIBRO DE FIRMAS -->
+        <section class="notes-section section reveal" id="mensajes">
+
+            <div class="notes-header">
+                <span class="section-label">03 — PALABRAS PARA TI</span>
+
+                <h2>Unas cuantas personas<br>
+                    quieren decirte <em>algo.</em>
+                </h2>
+
+                <p>
+                    No todo cabe en una fotografía.
+                    Por eso hemos dejado aquí algunas palabras
+                    de quienes tienen la suerte de compartir
+                    momentos contigo.
+                </p>
+            </div>
+
+            <div class="notes-grid" id="notesGrid">
+                <!-- Los mensajes se generan desde JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE ALEATORIO -->
+        <section class="surprise-section section reveal">
+
+            <div class="surprise-card">
+
+                <div class="surprise-stars">✧ · ✦ · ✧</div>
+
+                <span class="section-label">04 — UNA PEQUEÑA SORPRESA</span>
+
+                <h2>¿Y si alguien quiere<br>
+                    decirte algo más?</h2>
+
+                <p class="surprise-message" id="surpriseMessage">
+                    Hay un mensaje escondido esperando a que lo descubras...
+                </p>
+
+                <p class="surprise-author" id="surpriseAuthor"></p>
+
+                <button class="secondary-button" id="surpriseButton">
+                    Descubrir un mensaje ♡
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <section class="final-section section reveal" id="final">
+
+            <div class="final-flower">✿</div>
+
+            <span class="section-label">Y POR ÚLTIMO...</span>
+
+            <h2>
+                Que nunca te<br>
+                falten motivos<br>
+                para <em>sonreír.</em>
+            </h2>
+
+            <p>
+                Gracias por ser parte de tantos momentos bonitos.
+                Esperamos que hoy recibas, aunque sea un poquito,
+                de toda la alegría que tú repartes.
+            </p>
+
+            <button class="birthday-button" id="birthdayButton">
+                ¡FELIZ CUMPLEAÑOS, ALE! 🎂
+            </button>
+
+            <div class="final-signature">
+                Hecho con cariño por tus amigos de Heartopia
+                <span>♡</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- VISOR DE FOTOGRAFÍAS -->
+    <dialog class="photo-dialog" id="photoDialog">
+
+        <button class="close-dialog" id="closeDialog" aria-label="Cerrar">
+            ×
+        </button>
+
+        <img id="dialogImage" src="" alt="Fotografía ampliada">
+
+        <p id="dialogCaption"></p>
+
+    </dialog>
+
+
+    <footer>
+        Un pequeño rincón de recuerdos · Hecho para Ale ♡
+    </footer>
+
+</body>
+</html>
